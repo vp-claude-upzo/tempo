@@ -215,15 +215,31 @@ pub fn to_calendar_parts(
 ///
 /// Values can be escaped by putting brackets around them, like "[Hello!] YYYY".
 ///
-/// Available directives: YY (two-digit year), YYYY (four-digit year), M (month),
-/// MM (two-digit month), MMM (short month name), MMMM (full month name),
-/// D (day of the month), DD (two-digit day of the month),
-/// H (hour), HH (two-digit hour), h (12-hour clock hour), hh
-/// (two-digit 12-hour clock hour), m (minute), mm (two-digit minute),
-/// s (second), ss (two-digit second), SSS (millisecond), SSSS (microsecond),
-/// Z (offset from UTC), ZZ (offset from UTC with no ":"),
-/// z (short offset from UTC "-04", "Z"), zz (full offset from UTC as "-04:00"
-/// or "Z" if UTC), A (AM/PM), a (am/pm).
+/// Available directives:  
+/// YY (two-digit year)  
+/// YYYY (four-digit year)  
+/// M (month)  
+/// MM (two-digit month)  
+/// MMM (short month name)  
+/// MMMM (full month name)  
+/// D (day of the month)  
+/// DD (two-digit day of the month)  
+/// H (hour)  
+/// HH (two-digit hour)  
+/// h (12-hour clock hour)  
+/// hh (two-digit 12-hour clock hour)  
+/// m (minute)  
+/// mm (two-digit minute)  
+/// s (second)  
+/// ss (two-digit second)  
+/// SSS (millisecond)  
+/// SSSS (microsecond)  
+/// Z (offset from UTC)  
+/// ZZ (offset from UTC with no ":")  
+/// z (short offset from UTC "-04", "Z")  
+/// zz (full offset from UTC as "-04:00" or "Z" if UTC)  
+/// A (AM/PM)  
+/// a (am/pm)
 ///
 /// ## Example
 ///
